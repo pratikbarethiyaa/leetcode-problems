@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0263-ugly-number](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/0268-missing-number) |
 | [1352-product-of-the-last-k-numbers](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/3360-stone-removal-game) |
