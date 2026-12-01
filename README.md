@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0263-ugly-number](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/0268-missing-number) |
+| [1201-ugly-number-iii](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Breadth-First Search
 |  |
@@ -96,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/0268-missing-number) |
+| [1201-ugly-number-iii](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/1201-ugly-number-iii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -104,4 +107,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/0268-missing-number) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
