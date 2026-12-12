@@ -15,9 +15,7 @@ public:
                 }
             }
         }
-        if(mx2<0 || mx1>0){
-            return 1LL*mx1*mx2*100000;
-        }
-        return 1LL*mx1*mx2*100000*-1;
+        
+        return 1LL*mx1*mx2*100000;
     }
 };
