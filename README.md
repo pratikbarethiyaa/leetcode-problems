@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/0268-missing-number) |
+| [0496-next-greater-element-i](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/0496-next-greater-element-i) |
 | [0658-find-k-closest-elements](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/0658-find-k-closest-elements) |
 | [1202-smallest-string-with-swaps](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/1352-product-of-the-last-k-numbers) |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/0268-missing-number) |
+| [0496-next-greater-element-i](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/0496-next-greater-element-i) |
 | [1202-smallest-string-with-swaps](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/1357-apply-discount-every-n-orders) |
 | [2262-total-appeal-of-a-string](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/2262-total-appeal-of-a-string) |
@@ -224,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/0496-next-greater-element-i) |
 | [2104-sum-of-subarray-ranges](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Eulerian Circuit
@@ -249,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/0496-next-greater-element-i) |
 | [2104-sum-of-subarray-ranges](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/2104-sum-of-subarray-ranges) |
 ## Counting
 |  |
