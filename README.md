@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/0496-next-greater-element-i) |
 | [0658-find-k-closest-elements](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/0658-find-k-closest-elements) |
+| [0907-sum-of-subarray-minimums](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/0907-sum-of-subarray-minimums) |
 | [1202-smallest-string-with-swaps](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/1357-apply-discount-every-n-orders) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0907-sum-of-subarray-minimums](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/0907-sum-of-subarray-minimums) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -232,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/0496-next-greater-element-i) |
+| [0907-sum-of-subarray-minimums](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/0907-sum-of-subarray-minimums) |
 | [2104-sum-of-subarray-ranges](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Eulerian Circuit
@@ -258,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/0496-next-greater-element-i) |
+| [0907-sum-of-subarray-minimums](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/0907-sum-of-subarray-minimums) |
 | [2104-sum-of-subarray-ranges](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/2104-sum-of-subarray-ranges) |
 ## Counting
 |  |
