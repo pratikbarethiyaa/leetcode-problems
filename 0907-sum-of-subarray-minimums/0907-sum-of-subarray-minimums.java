@@ -1,6 +1,6 @@
 class Solution {
     int[] getNSL(int arr[],int n){
-        Stack<Integer> st=new Stack();
+        Stack<Integer> st=new Stack<>();
         int res[]=new int[n];
 
         for(int i=0;i<n;i++){
@@ -18,7 +18,7 @@ class Solution {
         return res;
     }
     int[] getNSR(int arr[],int n){
-        Stack<Integer> st=new Stack();
+        Stack<Integer> st=new Stack<>();
         int res[]=new int[n];
 
         for(int i=n-1;i>=0;i--){
