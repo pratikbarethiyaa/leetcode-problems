@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/2097-valid-arrangement-of-pairs) |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/pratikbarethiyaa/leetcode-problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
