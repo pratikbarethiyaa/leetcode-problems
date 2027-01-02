@@ -7,14 +7,14 @@ public:
         for(auto &c : s){
             if(c>='0' && c<='9'){
                 int dig=c-'0';
-                if(dig>mx2){
-                    mx1=mx2;
-                    mx2=dig;
-                }else if(dig>mx1 && dig<mx2){
+                if(dig>mx1){
+                    mx2=mx1;
                     mx1=dig;
+                }else if(dig>mx2 && dig<mx1){
+                    mx2=dig;
                 }
             }
         }
-        return mx1;
+        return mx2;
     }
 };
